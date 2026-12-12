@@ -1,0 +1,73 @@
+repo|category|level|lang|note_zh|why_zh
+trimstray/the-book-of-secret-knowledge|roadmap|core|en|IT/网络/安全手册与命令合集|工程速查第一入口
+Hack-with-Github/Awesome-Hacking|roadmap|core|en|黑客/渗透/安全研究资源大全|建立安全全景
+enaqx/awesome-pentest|roadmap|advanced|en|渗透测试资源与工具列表|选型/查漏
+sbilly/awesome-security|roadmap|advanced|en|安全软件、文档、书籍与资源合集|安全全景
+qazbnm456/awesome-web-security|roadmap|advanced|en|Web 安全资料与工具列表|Web 方向入口
+OWASP/CheatSheetSeries|web|core|en|OWASP 应用安全 Cheat Sheet|开发/评审速查
+OWASP/wstg|web|core|en|Web 安全测试指南|渗透测试流程
+OWASP/ASVS|web|advanced|en|应用安全验证标准|安全需求/验收
+OWASP/Top10|web|advanced|en|OWASP Web Top 10|Web 风险基线
+juice-shop/juice-shop|web|core|en|OWASP Juice Shop 现代 Web 靶场|练手首选
+digininja/DVWA|web|core|en|经典 DVWA 漏洞靶场|入门必做
+vulhub/vulhub|web|advanced|en|Docker 一键复现真实 CVE|复现漏洞
+zaproxy/zaproxy|web|core|en|OWASP ZAP Web 扫描/代理|开源 Burp 替代
+HackTricks-wiki/hacktricks|web|core|en|渗透技巧百科：Web/AD/云/移动|遇到问题先搜它
+NationalSecurityAgency/ghidra|binary|core|en|NSA 开源逆向框架|反汇编/反编译
+radareorg/radare2|binary|advanced|en|UNIX 风格逆向框架|命令行逆向
+angr/angr|binary|advanced|en|二进制分析/符号执行平台|自动化逆向
+mandiant/capa|binary|advanced|en|识别可执行文件能力|恶意/样本分析
+RPISEC/MBE|binary|core|en|Modern Binary Exploitation 课程|Pwn 系统学习
+guyinatuxedo/nightmare|binary|advanced|en|CTF Pwn 课程|从 0 到 ROP
+Gallopsled/pwntools|binary|core|en|Pwn/CTF Python 框架|写 exploit 必备
+fortra/impacket|network|core|en|网络协议/AD 利用 Python 库|内网协议
+SpecterOps/BloodHound|network|core|en|AD 攻击路径分析|内网必知
+lgandx/Responder|network|advanced|en|LLMNR/NBT-NS 欺骗|凭据捕获
+Pennyw0rth/NetExec|network|advanced|en|网络执行/横向工具|替代 CrackMapExec
+GhostPack/Rubeus|network|advanced|en|Kerberos 操作|AD 攻击
+ly4k/Certipy|network|advanced|en|AD CS 枚举与滥用|证书攻击
+bettercap/bettercap|network|advanced|en|网络/蓝牙/WiFi 侦察与中间人|网络攻防
+aquasecurity/trivy|cloud|core|en|镜像/依赖/IaC 漏洞扫描|云原生安全
+prowler-cloud/prowler|cloud|core|en|AWS/Azure/GCP 安全评估|云审计
+RhinoSecurityLabs/cloudgoat|cloud|advanced|en|AWS 漏洞靶场|云渗透练习
+RhinoSecurityLabs/pacu|cloud|advanced|en|AWS 利用框架|云攻击
+nccgroup/ScoutSuite|cloud|advanced|en|多云安全审计|云资产核查
+aquasecurity/kube-bench|cloud|advanced|en|K8s CIS 基线检查|集群加固
+aquasecurity/kube-hunter|cloud|advanced|en|K8s 弱点探测|集群攻击面
+SigmaHQ/sigma|blue|core|en|通用检测规则|检测工程
+VirusTotal/yara|blue|core|en|样本特征匹配|恶意分析/检测
+OISF/suricata|blue|advanced|en|网络 IDS/IPS|流量检测
+zeek/zeek|blue|advanced|en|网络安全监控框架|流量分析
+Velocidex/velociraptor|blue|advanced|en|终端取证与响应|DFIR
+TheHive-Project/TheHive|blue|advanced|en|事件响应管理平台|IR 流程
+MISP/MISP|blue|advanced|en|威胁情报共享平台|TI
+redcanaryco/atomic-red-team|blue|advanced|en|ATT&CK 原子化检测测试|检测验证
+apache/caldera|blue|advanced|en|对手模拟平台|红蓝对抗
+falcosecurity/falco|blue|advanced|en|云原生运行时安全|容器检测
+mandiant/flare-vm|malware|core|en|Windows 恶意分析环境|样本分析
+RPISEC/Malware|malware|advanced|en|恶意分析课程材料|系统学习
+rshipp/awesome-malware-analysis|malware|advanced|en|恶意分析资源列表|工具/资料
+ctf-wiki/ctf-wiki|ctf|core|zh|CTF 知识库：Web/Pwn/Crypto/Reverse|中文 CTF 入口
+firmianay/CTF-All-In-One|ctf|advanced|zh|CTF 竞赛权威指南|系统备赛
+apsdehal/awesome-ctf|ctf|advanced|en|CTF 框架/工具/资源|比赛工具箱
+nmap/nmap|tools|core|en|网络发现/端口扫描|侦察基础
+wireshark/wireshark|tools|core|en|抓包分析|协议排查
+hashcat/hashcat|tools|advanced|en|GPU 密码恢复|口令审计
+openwall/john|tools|advanced|en|John the Ripper 密码破解|口令审计
+rapid7/metasploit-framework|tools|core|en|渗透测试框架|漏洞利用
+sqlmapproject/sqlmap|tools|core|en|SQL 注入检测/利用|Web 渗透
+ffuf/ffuf|tools|core|en|快速 Web fuzz|目录/参数
+OJ/gobuster|tools|advanced|en|目录/DNS/VHost 爆破|侦察
+maurosoria/dirsearch|tools|advanced|en|Web 路径扫描|目录发现
+projectdiscovery/nuclei|tools|core|en|模板化漏洞扫描|批量检测
+projectdiscovery/subfinder|tools|advanced|en|被动子域名枚举|资产发现
+projectdiscovery/httpx|tools|advanced|en|HTTP 探活/指纹|资产测绘
+s0md3v/XSStrike|tools|optional|en|XSS 扫描|Web 漏洞
+wpscanteam/wpscan|tools|optional|en|WordPress 扫描|CMS 安全
+beefproject/beef|tools|optional|en|浏览器利用框架|客户端攻击
+jivoi/awesome-osint|bugbounty|core|en|OSINT 资源大全|信息收集
+Astrosp/Awesome-OSINT-List|bugbounty|advanced|en|OSINT 工具列表|OSINT
+nahamsec/Resources-for-Beginner-Bug-Bounty-Hunters|bugbounty|core|en|新手 Bug Bounty 资源|赏金入门
+EdOverflow/bugbounty-cheatsheet|bugbounty|advanced|en|Bug Bounty 速查|赏金技巧
+devanshbatham/Awesome-Bugbounty-Writeups|bugbounty|advanced|en|按漏洞类型分类的 writeup|学习报告
+sherlock-project/sherlock|bugbounty|advanced|en|用户名跨平台检索|OSINT

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this collection in teaching, research or hiring, please cite it."
+title: "Awesome Cybersecurity: Web, Binary, Cloud, Blue Team and CTF"
+abstract: >-
+  A curated cybersecurity roadmap with 72 repositories, 30+ labs, a 12-week plan and a tool cheatsheet.
+authors:
+  - family-names: "Liang"
+    given-names: "Zhengtao"
+    alias: "Serennity007"
+    affiliation: "Beijing Institute of Technology"
+year: 2026
+version: "1.0.0"
+date-released: 2026-12-12
+url: "https://github.com/Serennity007/awesome-cybersecurity"
+repository-code: "https://github.com/Serennity007/awesome-cybersecurity"
+license: MIT
